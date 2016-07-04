@@ -1,10 +1,19 @@
-@RequestBody에 내가 만든 객체를 parameter로 했다.
-Ex. @RequestBody Board board
+@RequestBody에 내가 만든 객체를 parameter로 받는 상황이었다.
+Ex. @RequestBody Board board          
 
-ajax (post method)에서 data가 계속 이상한 값으로 서버에 전달되었다. 
+--------------
+ajax (post method)에서 data가 계속 이상한 값으로 서버에 전달되었다.-> 415 error code 발생!!       
+나와같은삽질 : http://babolsk.tistory.com/1067        
+````
+contentType : "application/json; charset=UTF-8",
+````
+써주지 않았더니 한글 데이터가 비정상적으로 서버에 넘어갔고, 415에러를 만나게된다.      
 
+-----------------
+##### JSON.stringify()
 data를 json타입으로 그냥 넘긴 것이 잘못이었다. 
 참조 url : http://www.json.org/json-ko.html
+https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify
 
 json(javascript object notation): data교환형식
 
