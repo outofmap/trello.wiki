@@ -12,13 +12,13 @@ sudo service nginx start //nginx 실행 명령어
 
 curl http://localhost //welcome to nginx가 나오면 성공
 ````
-#### tomcat: 8080 port로 배포되어있는 상태인지 확인하기 
+##### tomcat: 8080 port로 배포되어있는 상태인지 확인하기 
 ````
 jps -v
 ````
 java process 확인하기 
 
-#### nginx virtualhost 설정
+##### nginx virtual host 설정
 /etc/nginx/sites-available 에서 설정파일을 생성 
 ````
 sudo vi /etc/nginx/sites-available/[project이름] 
