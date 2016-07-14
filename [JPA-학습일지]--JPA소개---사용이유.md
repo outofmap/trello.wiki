@@ -1,4 +1,4 @@
-* 김영한 저, '자바 ORM 표준 JPA 프로그래밍'으로 학습했어요. 
+* 김영한 저, '자바 ORM 표준 JPA 프로그래밍' 1장. JPA 소개 참조.
 
 ### JPA 소개
 * Java Persistence API : 자바진영의 ORM 기술 표준 
